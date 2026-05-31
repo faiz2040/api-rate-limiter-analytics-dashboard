@@ -1,0 +1,11 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java / Maven
+target/
+*.class
+
+# React / Node
+node_modules/
+dist/
